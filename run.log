@@ -1,0 +1,293 @@
+RUN 1
+RUN 2
+Loaded: player_decision_year (1992, 13)
+Loaded: hitter_22to25 (2659, 38)
+Loaded: hitter_26 (660, 38)
+Loaded: free_agent_candidates (106, 38)
+RUN 3
+   PlayerId            Name  ...  Appeared_next  WAR_next
+0      2136   David Peralta  ...              0  0.000000
+1      2396  Carlos Santana  ...              1  0.257205
+2      2967      Tommy Pham  ...              1  0.144950
+3      3473   Anthony Rizzo  ...              0  0.000000
+4      4940   Jason Heyward  ...              1 -0.520233
+
+[5 rows x 13 columns]
+(1992, 13)
+PlayerId           int64
+Name                 str
+DecisionYear       int64
+TargetYear         int64
+Age_t              int64
+WAR_t            float64
+wRC+_t           float64
+FRV_t            float64
+PA_t               int64
+Position_t           str
+HasDefense_t       int64
+Appeared_next      int64
+WAR_next         float64
+dtype: object
+RUN 4
+Development N: 1343
+Final Test N: 649
+Development unique players: 814
+
+Development transitions:
+DecisionYear  TargetYear
+2022          2023          689
+2023          2024          654
+Name: count, dtype: int64
+
+Final test transition:
+DecisionYear  TargetYear
+2024          2025          649
+Name: count, dtype: int64
+RUN 5
+RUN 6
+RUN 7
+Fold 1: Train N = 1074, Validation N = 269, Player overlap = 0
+Fold 2: Train N = 1074, Validation N = 269, Player overlap = 0
+Fold 3: Train N = 1074, Validation N = 269, Player overlap = 0
+Fold 4: Train N = 1075, Validation N = 268, Player overlap = 0
+Fold 5: Train N = 1075, Validation N = 268, Player overlap = 0
+RUN 8
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 9
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 10
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 11
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 12
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 13
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 14
+RUN 15
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 16
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 17
+Original WAR experiment retained; skipped in locked-parameter refit mode.
+RUN 18
+Refitted recorded WAR parameters: {'model__max_depth': 8, 'model__min_samples_leaf': 8, 'model__n_estimators': 500}
+RUN 19
+Refitted recorded WAR parameters: {'model__learning_rate': 0.01, 'model__max_depth': 4, 'model__min_samples_leaf': 20, 'model__n_estimators': 500}
+RUN 20
+RUN 21
+RUN 22
+MAE improvement over persistence: 14.87%
+RUN 23
+RUN 24
+RUN 25
+RUN 26
+RUN 27
+RUN 28
+RUN 29
+Historical training observations: 1992
+{'model__max_depth': 8, 'model__min_samples_leaf': 8, 'model__n_estimators': 500}
+{'model__learning_rate': 0.01, 'model__max_depth': 4, 'model__min_samples_leaf': 20, 'model__n_estimators': 500}
+Final RF and GB models refitted.
+RUN 30
+2025 players to predict: 667
+Duplicate PlayerIds: 0
+RUN 31
+RUN 32
+RUN 33
+Missing predictions: 0
+Min predicted WAR: -0.05975266696651055
+Max predicted WAR: 5.727151684416044
+RUN 34
+2025 prediction population: 667
+Appeared_2026
+1    534
+0    133
+Name: count, dtype: int64
+RUN 35
+RUN 36
+2026 MAE improvement over persistence: 20.01%
+RUN 37
+RUN 38
+RUN 39
+Number of free agents predicted: 106
+RUN 40
+Original FA tracker cohort sample size: 106
+Appeared_2026
+1    80
+0    26
+Name: count, dtype: int64
+Original FA tracker cohort WAR MAE: 0.5887589140045233
+Original FA tracker cohort baseline MAE: 0.9221649226132076
+   PlayerId  ... Baseline_Absolute_Error
+0     16478  ...                1.889649
+1     15998  ...                1.298437
+2     18345  ...                3.605158
+3     19251  ...                1.466441
+4     19612  ...                1.913780
+5     12552  ...                3.473767
+6     18564  ...                2.379503
+7     16997  ...                1.584567
+8     18839  ...                2.633470
+9     17678  ...                1.916329
+10    16442  ...                2.512492
+11    11739  ...                1.300860
+12    14854  ...                1.753055
+13    18030  ...                3.603383
+14    13152  ...                4.042315
+15    18568  ...                3.199033
+16    19363  ...                1.526836
+17    17929  ...                0.207562
+18    17338  ...                0.174691
+19    15223  ...                0.555255
+20    16512  ...                0.430709
+21    18795  ...                1.524563
+22    17982  ...                2.659072
+23    12976  ...                0.264503
+24    15674  ...                1.015110
+25    10324  ...                2.232727
+26    19287  ...                0.820563
+27    19858  ...                0.132439
+28     7802  ...                0.918547
+29    12144  ...                1.027301
+
+[30 rows x 13 columns]
+RUN 41
+Number of free agents with no 2026 MLB appearance: 26
+RUN 42
+Number of free agents with predicted WAR > 2025 WAR: 57
+RUN 43
+WAR training N: 689
+2024 prediction N: 654
+RUN 44
+Refitted recorded 2023-only parameters: {'model__max_depth': 4, 'model__min_samples_leaf': 8, 'model__n_estimators': 500}
+Refitted recorded 2023-only parameters: {'model__learning_rate': 0.02, 'model__max_depth': 2, 'model__min_samples_leaf': 10, 'model__n_estimators': 300}
+RUN 45
+RUN 46
+RUN 47
+DecisionYear
+2023    654
+2024    649
+2025    667
+dtype: int64
+RUN 48
+
+2023 offseason
+N: 301
+['Name', 'Pos', 'Bats', 'Thr', 'Prev Team', 'Age', 'Service Time', '2023 WAR', 'Proj WAR', 'Med Years', 'Med Total', 'Med AAV', 'QO', 'Signing Team', 'Years', 'Total Salary', 'AAV', 'Unnamed: 17', 'playerid']
+
+2024 offseason
+N: 280
+['Name', 'Pos', 'Bats', 'Thr', 'Prev Team', 'Age', 'Service Time', '2024 WAR', 'Proj WAR', 'Med Years', 'Med Total', 'Med AAV', 'QO', 'Signing Team', 'Years', 'Total Salary', 'AAV', 'Unnamed: 17', 'playerid']
+
+2025 offseason
+N: 302
+['Name', 'Pos', 'Bats', 'Thr', 'Prev Team', 'Age', 'Service Time', '2025 WAR', 'Proj WAR', 'Med Years', 'Med Total', 'Med AAV', 'QO', 'Signing Team', 'Years', 'Total Salary', 'AAV', 'Unnamed: 17', 'playerid']
+RUN 50
+              MLB_Agreement  Minor_Agreement  Selected_From_Minors
+DecisionYear                                                      
+2023                    164              388                    75
+2024                    158              375                     0
+RUN 51
+RUN 52
+Years [2023, 2024]: missing FA ID rows=0; eligible player-years=240; feature conflicts=0
+Years [2025]: missing FA ID rows=0; eligible player-years=116; feature conflicts=0
+Development candidates: 239
+2025 prediction candidates: 116
+Known ineligible historical candidates: 1
+Candidate_Source  FA_Tracker  FA_Tracker_and_NonTender  NonTender_supplement
+DecisionYear                                                                
+2023                     107                        12                     6
+2024                      96                        11                     7
+2025                      94                        12                    10
+    PlayerId                 Name  ...  QO_t Predicted_WAR_next
+72     13602       Patrick Wisdom  ...   0.0          -0.033107
+143    16953       Chadwick Tromp  ...   0.0           0.066116
+161    18054         Sam Haggerty  ...   0.0           0.066591
+163    18400           Juan Yepez  ...   0.0           0.145160
+167    19212       Taylor Kohlwey  ...   0.0           0.073827
+183    19931        Luke Williams  ...   0.0           0.103096
+184    20002        Bryce Johnson  ...   0.0           0.125119
+187    20242          Kevin Smith  ...   0.0           0.100876
+189    20626         Logan Porter  ...   0.0           0.194474
+192    22232          Mason McCoy  ...   0.0           0.148431
+193    23395         Eric Wagaman  ...   0.0           0.156395
+194    23788         Jordyn Adams  ...   0.0           0.659212
+200    29524       Bryce Teodosio  ...   0.0           0.383918
+313    18848           Yohel Pozo  ...   0.0           0.319567
+330    21735     Sebastián Rivero  ...   0.0           0.096486
+333    22707      Gustavo Campero  ...   0.0           0.094775
+334    22842    Alexander Canario  ...   0.0           0.444285
+335    23790        Will Banfield  ...   0.0           0.215178
+337    24496  DaShawn Keirsey Jr.  ...   0.0           0.054351
+338    25346          Ronny Simon  ...   0.0           0.106068
+339    25660         Will Brennan  ...   0.0           0.059401
+340    25845       Michael Toglia  ...   0.0           0.076733
+344    31522             Tim Elko  ...   0.0           0.017177
+
+[23 rows x 7 columns]
+Expanded free-agent WAR MAE: 0.5619493816339219
+Expanded free-agent WAR baseline MAE: 0.8858391124568965
+RUN 53
+Review_Status  Manual_verified  ...  All
+DecisionYear                    ...     
+2023                         6  ...  125
+2024                         5  ...  114
+All                         11  ...  239
+
+[3 rows x 7 columns]
+Usable development observations: 119
+Unresolved/excluded label observations: 120
+DecisionYear
+2023    55
+2024    64
+dtype: int64
+RUN 55
+                                     N  ...  Median_Service_Time
+DecisionYear Eligible_AAV_Training      ...                     
+2023         False                  70  ...             6.383721
+             True                   55  ...             6.959302
+2024         False                  50  ...             7.875000
+             True                   64  ...             7.058140
+
+[4 rows x 5 columns]
+              size  sum      mean
+DecisionYear                     
+2023           125   55  0.440000
+2024           114   64  0.561404
+Age_t                 0
+Service_Time_t        0
+WAR_t                 0
+Predicted_WAR_next    0
+Position_t            0
+QO_t                  0
+dtype: int64
+Unique historical player IDs: 99
+              count      mean       std   min     25%     50%   75%        max
+DecisionYear                                                                  
+2023           55.0  5.668273  5.665412  0.74  1.7875  4.0000  7.75  26.666667
+2024           64.0  7.489509  9.077217  0.77  1.7125  4.0125  8.50  51.000000
+RUN 57
+Fold 1: train=95, validation=24
+Fold 2: train=95, validation=24
+Fold 3: train=95, validation=24
+Fold 4: train=95, validation=24
+Fold 5: train=96, validation=23
+RUN 58
+          Model  CV_MAE_M  CV_SD_M                                           Best_Params
+     RF Premium  2.778895 0.286176 {'model__max_depth': 3, 'model__min_samples_leaf': 3}
+  Ridge Premium  3.057290 0.546010                                  {'model__alpha': 10}
+Linear baseline  3.251522 0.592419                                                    {}
+RUN 60
+Review_Status  Manual_verified  ...  All
+DecisionYear                    ...     
+2025                         1  ...  116
+All                          1  ...  116
+
+[2 rows x 6 columns]
+Final test coverage: 50 / 116
+RUN 61
+          Model  N    MAE_M   RMSE_M  Mean_Residual_M  Mean_Prediction_M  Mean_Actual_M
+     RF Premium 50 4.075675 7.636667         2.827602           8.175195      11.002797
+  Ridge Premium 50 4.158869 7.648022         2.942936           8.059861      11.002797
+Linear baseline 50 3.969826 7.536671         2.820464           8.182333      11.002797

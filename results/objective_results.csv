@@ -1,0 +1,37 @@
+Model,Budget_M,Objective,Feasible_N,Status,ID_3B,ID_other,Player_3B,Player_other,Pred_WAR,Pred_AAV_M,Efficiency,Actual_AAV_M,Known_AAV_Subtotal_M,Known_AAV_N,Actual_WAR,Observed_Status
+RF Premium,2.78,Max WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+RF Premium,2.78,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+RF Premium,2.78,Max efficiency,0,Infeasible,,,,,,,,,,0,,Not applicable
+RF Premium,5.0,Max WAR,516,Optimal,13185,18819,Orlando Arcia,Andy Ibáñez,0.4029973192449504,4.675473349008046,0.08619390790249094,,1.2,1,-0.529609085,Unknown
+RF Premium,5.0,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+RF Premium,5.0,Max efficiency,516,Optimal,13185,21897,Orlando Arcia,Christopher Morel,0.3722929036956011,4.247604278556803,0.0876477372374467,,2.0,1,-0.9838102360000001,Unknown
+RF Premium,10.0,Max WAR,1261,Optimal,19858,18568,Luis Rengifo,Luis Arraez,1.3151358220134315,9.49751021143266,0.1384716407496285,15.5,15.5,2,4.12965217,Over budget
+RF Premium,10.0,Min cost at reference WAR,80,Optimal,19997,18568,Santiago Espinal,Luis Arraez,0.9619816592309279,7.30303831749836,0.13172348513165855,,12.0,1,4.1616252860000005,Over budget
+RF Premium,10.0,Max efficiency,1261,Optimal,19858,18568,Luis Rengifo,Luis Arraez,1.3151358220134315,9.49751021143266,0.1384716407496285,15.5,15.5,2,4.12965217,Over budget
+RF Premium,20.0,Max WAR,1517,Optimal,19858,19251,Luis Rengifo,Pete Alonso,3.3864370960303636,19.766184958684953,0.171324770212798,34.5,34.5,2,4.974423901,Over budget
+RF Premium,20.0,Min cost at reference WAR,316,Optimal,19997,18568,Santiago Espinal,Luis Arraez,0.9619816592309279,7.30303831749836,0.13172348513165855,,12.0,1,4.1616252860000005,Unknown
+RF Premium,20.0,Max efficiency,1517,Optimal,19734,19251,Josh Rojas,Pete Alonso,3.1067305401650422,17.762373150719412,0.17490514999338438,,31.0,1,4.724277713,Over budget
+Ridge Premium,2.78,Max WAR,82,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.828033580299603,0.20186451545127268,,,0,-0.16339961200000003,Unknown
+Ridge Premium,2.78,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+Ridge Premium,2.78,Max efficiency,82,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.828033580299603,0.20186451545127268,,,0,-0.16339961200000003,Unknown
+Ridge Premium,5.0,Max WAR,421,Optimal,13185,9774,Orlando Arcia,Christian Vázquez,0.5407820100717585,4.991428896472918,0.10834212432714209,,,0,0.144232705,Unknown
+Ridge Premium,5.0,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+Ridge Premium,5.0,Max efficiency,421,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.828033580299603,0.20186451545127268,,,0,-0.16339961200000003,Unknown
+Ridge Premium,10.0,Max WAR,1175,Optimal,13185,18568,Orlando Arcia,Luis Arraez,1.0727140517842295,9.067235113428236,0.11830663243700168,,12.0,1,4.16966173,Over budget
+Ridge Premium,10.0,Min cost at reference WAR,17,Optimal,16512,18848,Isiah Kiner-Falefa,Yohel Pozo,0.9128349275454836,8.393437544365664,0.1087557895940085,,6.0,1,1.0054276949999998,Unknown
+Ridge Premium,10.0,Max efficiency,1175,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.828033580299603,0.20186451545127268,,,0,-0.16339961200000003,Unknown
+Ridge Premium,20.0,Max WAR,1529,Optimal,18015,19251,Paul DeJong,Pete Alonso,3.179984815569792,19.9384894746701,0.15948975571141694,,31.0,1,4.951055393,Over budget
+Ridge Premium,20.0,Min cost at reference WAR,328,Optimal,16512,18848,Isiah Kiner-Falefa,Yohel Pozo,0.9128349275454836,8.393437544365664,0.1087557895940085,,6.0,1,1.0054276949999998,Unknown
+Ridge Premium,20.0,Max efficiency,1529,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.828033580299603,0.20186451545127268,,,0,-0.16339961200000003,Unknown
+Linear baseline,2.78,Max WAR,145,Optimal,13185,18819,Orlando Arcia,Andy Ibáñez,0.4029973192449504,2.5285541234100117,0.15937856165066686,,1.2,1,-0.529609085,Unknown
+Linear baseline,2.78,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+Linear baseline,2.78,Max efficiency,145,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.56,0.23654814930502213,,,0,-0.16339961200000003,Unknown
+Linear baseline,5.0,Max WAR,455,Optimal,16512,13185,Isiah Kiner-Falefa,Orlando Arcia,0.7964178092286642,4.6196995911738705,0.1723960169943201,,6.0,1,1.136941713,Over budget
+Linear baseline,5.0,Min cost at reference WAR,0,Infeasible,,,,,,,,,,0,,Not applicable
+Linear baseline,5.0,Max efficiency,455,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.56,0.23654814930502213,,,0,-0.16339961200000003,Unknown
+Linear baseline,10.0,Max WAR,1143,Optimal,13185,11739,Orlando Arcia,J.T. Realmuto,1.494803942614026,9.990636654579388,0.14962048909354098,,15.0,1,0.7411126610000001,Over budget
+Linear baseline,10.0,Min cost at reference WAR,24,Optimal,16512,18848,Isiah Kiner-Falefa,Yohel Pozo,0.9128349275454836,7.692714396404271,0.11866226672501463,,6.0,1,1.0054276949999998,Unknown
+Linear baseline,10.0,Max efficiency,1143,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.56,0.23654814930502213,,,0,-0.16339961200000003,Unknown
+Linear baseline,20.0,Max WAR,1517,Optimal,18015,19251,Paul DeJong,Pete Alonso,3.179984815569792,19.940767590340517,0.1594715349428276,,31.0,1,4.951055393,Over budget
+Linear baseline,20.0,Min cost at reference WAR,316,Optimal,16512,18848,Isiah Kiner-Falefa,Yohel Pozo,0.9128349275454836,7.692714396404271,0.11866226672501463,,6.0,1,1.0054276949999998,Unknown
+Linear baseline,20.0,Max efficiency,1517,Optimal,19734,13185,Josh Rojas,Orlando Arcia,0.36901511291583455,1.56,0.23654814930502213,,,0,-0.16339961200000003,Unknown

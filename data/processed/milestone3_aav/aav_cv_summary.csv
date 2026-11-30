@@ -1,0 +1,7 @@
+Model,CV_Mean_MAE_USD,CV_SD_MAE_USD,Best_Params,Role
+Random Forest,2782367.9057226577,280562.7569805277,"{'model__max_depth': 3, 'model__min_samples_leaf': 3}",Candidate model
+Gradient Boosting,2896126.161084889,444569.5875141521,"{'model__learning_rate': 0.03, 'model__max_depth': 2, 'model__min_samples_leaf': 5, 'model__n_estimators': 100}",Candidate model
+Ridge Regression,3057716.8283912987,545354.4716820995,{'model__alpha': 10},Candidate model
+Linear Regression,3251522.0152757918,592419.172379575,{},Primary baseline
+Log-Ridge,3412733.006019849,913764.4686499225,{'model__regressor__alpha': 100},Candidate model
+Median baseline,5007374.356280194,1261684.8160413112,{},Naive baseline

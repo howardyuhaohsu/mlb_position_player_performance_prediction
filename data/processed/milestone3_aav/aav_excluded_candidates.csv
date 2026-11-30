@@ -1,0 +1,2 @@
+PlayerId,DecisionYear,Service_Time_t,QO_t,Feature_Conflict,Candidate_Source,NonTenderDate,Name,Age_t,Position_t,WAR_t,Predicted_WAR_next,TargetYear
+7859,2023,11.593023255813954,0.0,False,FA_Tracker,,Charlie Blackmon,36,RF,0.789710319,0.3220894851909184,2024

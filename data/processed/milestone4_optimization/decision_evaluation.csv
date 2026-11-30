@@ -1,0 +1,17 @@
+Scenario,Budget,Strategy,Feasible_Assignments,Status,Player_3B,Player_C_1B_DH,PlayerId_3B,PlayerId_C_1B_DH,Total_Predicted_WAR,Total_Predicted_AAV,Remaining_Budget,Actual_Budget_Status,Total_Actual_WAR,Total_Actual_AAV,Known_AAV_Count,Known_AAV_Subtotal,Budget_Violation
+Conservative,2780000,Optimization,0,Infeasible,,,,,,,,Not applicable (no predicted-feasible pair),,,,,
+Conservative,2780000,Highest_WAR,0,Infeasible,,,,,,,,Not applicable (no predicted-feasible pair),,,,,
+Conservative,2780000,Lowest_AAV,0,Infeasible,,,,,,,,Not applicable (no predicted-feasible pair),,,,,
+Conservative,2780000,WAR_per_Dollar,0,Infeasible,,,,,,,,Not applicable (no predicted-feasible pair),,,,,
+Moderate,5000000,Optimization,518,Optimal,Orlando Arcia,Andy Ibáñez,13185,18819,0.4029973192449504,4610974.190119431,389025.80988056865,Unknown (missing AAV),-0.529609085,,1.0,1200000.0,
+Moderate,5000000,Highest_WAR,518,Feasible,Paul DeJong,Tim Elko,18015,31522,0.2562964687469865,4992423.892700351,7576.107299649157,Unknown (missing AAV),0.0,,0.0,,
+Moderate,5000000,Lowest_AAV,518,Feasible,Santiago Espinal,Tim Elko,19997,31522,0.1095945864250549,3520805.7817668244,1479194.2182331756,Unknown (missing AAV),0.055341624,,0.0,,
+Moderate,5000000,WAR_per_Dollar,518,Feasible,Orlando Arcia,Christopher Morel,13185,21897,0.3722929036956011,4182535.525933859,817464.4740661411,Unknown (missing AAV),-0.9838102360000001,,1.0,2000000.0,
+Aggressive,10000000,Optimization,1264,Optimal,Luis Rengifo,Luis Arraez,19858,18568,1.3151358220134315,9438103.860436544,561896.1395634562,Over budget,4.12965217,15500000.0,2.0,15500000.0,5500000.0
+Aggressive,10000000,Highest_WAR,1264,Feasible,Jorge Polanco,Will Banfield,13152,23790,1.1854375672034663,9816341.473170068,183658.52682993189,Unknown (missing AAV),-1.657028027,,1.0,20000000.0,
+Aggressive,10000000,Lowest_AAV,1264,Feasible,Santiago Espinal,Tim Elko,19997,31522,0.1095945864250549,3520805.7817668244,6479194.218233176,Unknown (missing AAV),0.055341624,,0.0,,
+Aggressive,10000000,WAR_per_Dollar,1264,Feasible,Luis Rengifo,Luis Arraez,19858,18568,1.3151358220134315,9438103.860436544,561896.1395634562,Over budget,4.12965217,15500000.0,2.0,15500000.0,5500000.0
+High_Investment,20000000,Optimization,1517,Optimal,Luis Rengifo,Pete Alonso,19858,19251,3.3864370960303636,19777128.526768632,222871.47323136777,Over budget,4.974423901,34500000.0,2.0,34500000.0,14500000.0
+High_Investment,20000000,Highest_WAR,1517,Feasible,Luis Rengifo,Pete Alonso,19858,19251,3.3864370960303636,19777128.526768632,222871.47323136777,Over budget,4.974423901,34500000.0,2.0,34500000.0,14500000.0
+High_Investment,20000000,Lowest_AAV,1517,Feasible,Santiago Espinal,Tim Elko,19997,31522,0.1095945864250549,3520805.7817668244,16479194.218233176,Unknown (missing AAV),0.055341624,,0.0,,
+High_Investment,20000000,WAR_per_Dollar,1517,Feasible,Luis Rengifo,Pete Alonso,19858,19251,3.3864370960303636,19777128.526768632,222871.47323136777,Over budget,4.974423901,34500000.0,2.0,34500000.0,14500000.0

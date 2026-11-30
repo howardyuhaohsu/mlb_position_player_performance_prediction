@@ -1,0 +1,16 @@
+DecisionYear,Review_Status,N
+2023,Manual_verified,6
+2023,Matched_preseason_MLB,49
+2023,No_preseason_MLB_record,66
+2023,Review_below_minimum,3
+2023,Review_selection_annual_rate,1
+2024,Manual_verified,5
+2024,Matched_preseason_MLB,57
+2024,Matched_roster_selection_proxy,2
+2024,No_preseason_MLB_record,49
+2024,Review_below_minimum,1
+2025,Manual_verified,1
+2025,Matched_preseason_MLB,49
+2025,No_preseason_MLB_record,63
+2025,Review_below_minimum,2
+2025,Review_missing_or_multiple_AAV,1

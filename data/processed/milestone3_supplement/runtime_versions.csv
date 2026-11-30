@@ -1,0 +1,7 @@
+Item,Value
+Python,3.14.7
+pandas,3.0.6
+numpy,2.5.4
+scikit-learn,1.9.1
+Bootstrap seed,42
+Bootstrap replicates,10000

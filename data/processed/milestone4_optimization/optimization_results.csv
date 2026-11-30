@@ -1,0 +1,5 @@
+Scenario,Budget,Strategy,Feasible_Assignments,Status,Player_3B,Player_C_1B_DH,PlayerId_3B,PlayerId_C_1B_DH,Total_Predicted_WAR,Total_Predicted_AAV,Remaining_Budget
+Conservative,2780000,Optimization,0,Infeasible,,,,,,,
+Moderate,5000000,Optimization,518,Optimal,Orlando Arcia,Andy Ibáñez,13185,18819,0.4029973192449504,4610974.190119431,389025.80988056865
+Aggressive,10000000,Optimization,1264,Optimal,Luis Rengifo,Luis Arraez,19858,18568,1.3151358220134315,9438103.860436544,561896.1395634562
+High_Investment,20000000,Optimization,1517,Optimal,Luis Rengifo,Pete Alonso,19858,19251,3.3864370960303636,19777128.526768632,222871.47323136777

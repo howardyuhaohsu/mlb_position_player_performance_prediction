@@ -1,0 +1,25 @@
+Model,Scenario,Budget,Cost_Multiplier,Feasible_Assignments,Best_Predicted_WAR,Player_3B,Player_C_1B_DH
+Original RF,Conservative,2780000,0.8,0,,,
+Original RF,Conservative,2780000,1.0,0,,,
+Original RF,Conservative,2780000,1.2,0,,,
+Original RF,Moderate,5000000,0.8,693,0.6210024023095717,Luis Rengifo,Andrew Knizner
+Original RF,Moderate,5000000,1.0,518,0.4029973192449504,Orlando Arcia,Andy Ibáñez
+Original RF,Moderate,5000000,1.2,345,0.3482555386017673,Orlando Arcia,Tomás Nido
+Original RF,Aggressive,10000000,0.8,1337,1.8398234109718576,Jorge Polanco,Luis Arraez
+Original RF,Aggressive,10000000,1.0,1264,1.3151358220134317,Luis Rengifo,Luis Arraez
+Original RF,Aggressive,10000000,1.2,1121,1.0727140517842295,Orlando Arcia,Luis Arraez
+Original RF,High Investment,20000000,0.8,1580,4.4000695178847655,Willi Castro,Cody Bellinger
+Original RF,High Investment,20000000,1.0,1517,3.3864370960303636,Luis Rengifo,Pete Alonso
+Original RF,High Investment,20000000,1.2,1387,1.8398234109718576,Jorge Polanco,Luis Arraez
+Linear Regression,Conservative,2780000,0.8,219,0.442269388320584,Paul DeJong,Orlando Arcia
+Linear Regression,Conservative,2780000,1.0,145,0.4029973192449504,Orlando Arcia,Andy Ibáñez
+Linear Regression,Conservative,2780000,1.2,89,0.3690151129158345,Josh Rojas,Orlando Arcia
+Linear Regression,Moderate,5000000,0.8,670,0.8209297340735215,Adam Frazier,Orlando Arcia
+Linear Regression,Moderate,5000000,1.0,455,0.7964178092286642,Isiah Kiner-Falefa,Orlando Arcia
+Linear Regression,Moderate,5000000,1.2,317,0.442269388320584,Paul DeJong,Orlando Arcia
+Linear Regression,Aggressive,10000000,0.8,1274,1.530773432382656,Paul DeJong,J.T. Realmuto
+Linear Regression,Aggressive,10000000,1.0,1143,1.494803942614026,Orlando Arcia,J.T. Realmuto
+Linear Regression,Aggressive,10000000,1.2,984,0.9308999207484688,Isiah Kiner-Falefa,Christian Vázquez
+Linear Regression,High Investment,20000000,0.8,1584,4.375228264960126,Adam Frazier,Cody Bellinger
+Linear Regression,High Investment,20000000,1.0,1517,3.179984815569792,Paul DeJong,Pete Alonso
+Linear Regression,High Investment,20000000,1.2,1426,2.360469016172309,Eugenio Suárez,Orlando Arcia

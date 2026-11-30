@@ -1,0 +1,30 @@
+          Model  Budget_M  Feasible_N     Status ID_3B ID_other          Player_3B      Player_other  Pred_WAR  Pred_AAV_M  Efficiency  Actual_AAV_M  Known_AAV_Subtotal_M  Known_AAV_N  Actual_WAR Observed_Status
+     RF Premium      2.78           0 Infeasible   NaN      NaN                NaN               NaN       NaN         NaN         NaN           NaN                   NaN            0         NaN  Not applicable
+     RF Premium      5.00         516    Optimal 13185    18819      Orlando Arcia       Andy Ibáñez  0.402997    4.675473    0.086194           NaN                   1.2            1   -0.529609         Unknown
+     RF Premium     10.00        1261    Optimal 19858    18568       Luis Rengifo       Luis Arraez  1.315136    9.497510    0.138472          15.5                  15.5            2    4.129652     Over budget
+     RF Premium     20.00        1517    Optimal 19858    19251       Luis Rengifo       Pete Alonso  3.386437   19.766185    0.171325          34.5                  34.5            2    4.974424     Over budget
+  Ridge Premium      2.78          82    Optimal 19734    13185         Josh Rojas     Orlando Arcia  0.369015    1.828034    0.201865           NaN                   NaN            0   -0.163400         Unknown
+  Ridge Premium      5.00         421    Optimal 13185     9774      Orlando Arcia Christian Vázquez  0.540782    4.991429    0.108342           NaN                   NaN            0    0.144233         Unknown
+  Ridge Premium     10.00        1175    Optimal 13185    18568      Orlando Arcia       Luis Arraez  1.072714    9.067235    0.118307           NaN                  12.0            1    4.169662     Over budget
+  Ridge Premium     20.00        1529    Optimal 18015    19251        Paul DeJong       Pete Alonso  3.179985   19.938489    0.159490           NaN                  31.0            1    4.951055     Over budget
+Linear baseline      2.78         145    Optimal 13185    18819      Orlando Arcia       Andy Ibáñez  0.402997    2.528554    0.159379           NaN                   1.2            1   -0.529609         Unknown
+Linear baseline      5.00         455    Optimal 16512    13185 Isiah Kiner-Falefa     Orlando Arcia  0.796418    4.619700    0.172396           NaN                   6.0            1    1.136942     Over budget
+Linear baseline     10.00        1143    Optimal 13185    11739      Orlando Arcia     J.T. Realmuto  1.494804    9.990637    0.149620           NaN                  15.0            1    0.741113     Over budget
+Linear baseline     20.00        1517    Optimal 18015    19251        Paul DeJong       Pete Alonso  3.179985   19.940768    0.159472           NaN                  31.0            1    4.951055     Over budget
+          Model  Budget_M  All_N  Known_N  Pred_Feasible_N  Known_Actual_Feasible_N  True_Feasible  False_Infeasible  False_Feasible  True_Infeasible  Unknown_Pred_Feasible
+     RF Premium      2.78   1675      298                0                        6              0                 6               0              292                      0
+     RF Premium      5.00   1675      298              516                       32             10                22               6              260                    500
+     RF Premium     10.00   1675      298             1261                       98             94                 4              34              166                   1133
+     RF Premium     20.00   1675      298             1517                      169            166                 3              48               81                   1303
+  Ridge Premium      2.78   1675      298               82                        6              0                 6               0              292                     82
+  Ridge Premium      5.00   1675      298              421                       32              5                27               2              264                    414
+  Ridge Premium     10.00   1675      298             1175                       98             90                 8              13              187                   1072
+  Ridge Premium     20.00   1675      298             1529                      169            169                 0              54               75                   1306
+Linear baseline      2.78   1675      298              145                        6              1                 5               0              292                    144
+Linear baseline      5.00   1675      298              455                       32              7                25               3              263                    445
+Linear baseline     10.00   1675      298             1143                       98             86                12              10              190                   1047
+Linear baseline     20.00   1675      298             1517                      169            169                 0              47               82                   1301
+          Model  Reference_Pred_WAR  Reference_Pred_AAV_M  Min_Pair_AAV_M        Min_Cost_3B Min_Cost_Other  Min_Cost_WAR  Min_Cost_AAV_M  Frontier_N  Reference_Actual_WAR  Reference_Actual_AAV_M
+     RF Premium            0.902626              9.402374         3.57817   Santiago Espinal    Luis Arraez      0.961982        7.303038          80             -0.463353                     NaN
+  Ridge Premium            0.902626              9.044224         1.56000 Isiah Kiner-Falefa     Yohel Pozo      0.912835        8.393438          46             -0.463353                     NaN
+Linear baseline            0.902626              8.615769         1.56000 Isiah Kiner-Falefa     Yohel Pozo      0.912835        7.692714          37             -0.463353                     NaN

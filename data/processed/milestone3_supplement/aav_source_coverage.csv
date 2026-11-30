@@ -1,0 +1,10 @@
+DecisionYear,Candidate_Source,Candidates,Verified,Coverage
+2023,FA_Tracker,107,48,0.4485981308411215
+2023,FA_Tracker_and_NonTender,12,7,0.5833333333333334
+2023,NonTender_supplement,6,0,0.0
+2024,FA_Tracker,96,53,0.5520833333333334
+2024,FA_Tracker_and_NonTender,11,10,0.9090909090909091
+2024,NonTender_supplement,7,1,0.14285714285714285
+2025,FA_Tracker,94,40,0.425531914893617
+2025,FA_Tracker_and_NonTender,12,9,0.75
+2025,NonTender_supplement,10,1,0.1

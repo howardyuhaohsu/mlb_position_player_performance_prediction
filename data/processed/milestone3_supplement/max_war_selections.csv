@@ -1,0 +1,9 @@
+Model,Scenario,Budget,Minimum_Predicted_Cost,Status,Player_3B,Player_C_1B_DH,PlayerId_3B,PlayerId_C_1B_DH,Total_Predicted_WAR,Actual_WAR,Actual_AAV,Model_Cost,Actual_Budget_Status
+Original RF,Conservative,2780000,3520805.7817668244,Infeasible,,,,,,,,,
+Original RF,Moderate,5000000,3520805.7817668244,Optimal,Orlando Arcia,Andy Ibáñez,13185,18819,0.4029973192449504,-0.529609085,,4610974.190119431,Unknown
+Original RF,Aggressive,10000000,3520805.7817668244,Optimal,Luis Rengifo,Luis Arraez,19858,18568,1.3151358220134317,4.12965217,15500000.0,9438103.860436544,Over
+Original RF,High Investment,20000000,3520805.7817668244,Optimal,Luis Rengifo,Pete Alonso,19858,19251,3.3864370960303636,4.974423901,34500000.0,19777128.526768632,Over
+Linear Regression,Conservative,2780000,1560000.0,Optimal,Orlando Arcia,Andy Ibáñez,13185,18819,0.4029973192449504,-0.529609085,,2528554.1234100116,Unknown
+Linear Regression,Moderate,5000000,1560000.0,Optimal,Isiah Kiner-Falefa,Orlando Arcia,16512,13185,0.7964178092286642,1.136941713,,4619699.5911738705,Unknown
+Linear Regression,Aggressive,10000000,1560000.0,Optimal,Orlando Arcia,J.T. Realmuto,13185,11739,1.494803942614026,0.7411126610000001,,9990636.654579388,Unknown
+Linear Regression,High Investment,20000000,1560000.0,Optimal,Paul DeJong,Pete Alonso,18015,19251,3.179984815569792,4.951055393,,19940767.590340517,Unknown

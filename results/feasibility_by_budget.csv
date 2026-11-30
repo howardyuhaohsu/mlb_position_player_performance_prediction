@@ -1,0 +1,13 @@
+Model,Budget_M,All_N,Known_N,Pred_Feasible_N,Known_Actual_Feasible_N,True_Feasible,False_Infeasible,False_Feasible,True_Infeasible,Unknown_Pred_Feasible
+RF Premium,2.78,1675,298,0,6,0,6,0,292,0
+RF Premium,5.0,1675,298,516,32,10,22,6,260,500
+RF Premium,10.0,1675,298,1261,98,94,4,34,166,1133
+RF Premium,20.0,1675,298,1517,169,166,3,48,81,1303
+Ridge Premium,2.78,1675,298,82,6,0,6,0,292,82
+Ridge Premium,5.0,1675,298,421,32,5,27,2,264,414
+Ridge Premium,10.0,1675,298,1175,98,90,8,13,187,1072
+Ridge Premium,20.0,1675,298,1529,169,169,0,54,75,1306
+Linear baseline,2.78,1675,298,145,6,1,5,0,292,144
+Linear baseline,5.0,1675,298,455,32,7,25,3,263,445
+Linear baseline,10.0,1675,298,1143,98,86,12,10,190,1047
+Linear baseline,20.0,1675,298,1517,169,169,0,47,82,1301
