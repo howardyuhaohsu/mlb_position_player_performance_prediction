@@ -1,0 +1,31 @@
+Model,Variant,Params,Validation_MAE_M
+Linear baseline,With WAR,{},3.556645302175382
+Ridge Premium,With WAR,"{""alpha"": 0.1}",3.549079262773396
+Ridge Premium,With WAR,"{""alpha"": 1}",3.4913268994746645
+Ridge Premium,With WAR,"{""alpha"": 10}",3.361820555146689
+Ridge Premium,With WAR,"{""alpha"": 50}",3.4700723470527643
+Ridge Premium,With WAR,"{""alpha"": 100}",3.836583316708298
+RF Premium,With WAR,"{""max_depth"": 2, ""min_samples_leaf"": 3}",3.564683586088435
+RF Premium,With WAR,"{""max_depth"": 2, ""min_samples_leaf"": 5}",3.70445871328559
+RF Premium,With WAR,"{""max_depth"": 2, ""min_samples_leaf"": 10}",4.355442777092156
+RF Premium,With WAR,"{""max_depth"": 3, ""min_samples_leaf"": 3}",3.5414293007168594
+RF Premium,With WAR,"{""max_depth"": 3, ""min_samples_leaf"": 5}",3.6894938385360594
+RF Premium,With WAR,"{""max_depth"": 3, ""min_samples_leaf"": 10}",4.355380878167177
+RF Premium,With WAR,"{""max_depth"": 5, ""min_samples_leaf"": 3}",3.561193399443603
+RF Premium,With WAR,"{""max_depth"": 5, ""min_samples_leaf"": 5}",3.6906422427752723
+RF Premium,With WAR,"{""max_depth"": 5, ""min_samples_leaf"": 10}",4.355380878167177
+Linear baseline,Without WAR,{},3.384726081909964
+Ridge Premium,Without WAR,"{""alpha"": 0.1}",3.382690078850499
+Ridge Premium,Without WAR,"{""alpha"": 1}",3.3395169966727662
+Ridge Premium,Without WAR,"{""alpha"": 10}",3.323122346384805
+Ridge Premium,Without WAR,"{""alpha"": 50}",3.8244337133101807
+Ridge Premium,Without WAR,"{""alpha"": 100}",4.23123394504428
+RF Premium,Without WAR,"{""max_depth"": 2, ""min_samples_leaf"": 3}",3.8307445931743622
+RF Premium,Without WAR,"{""max_depth"": 2, ""min_samples_leaf"": 5}",3.967638326978569
+RF Premium,Without WAR,"{""max_depth"": 2, ""min_samples_leaf"": 10}",4.517542513356744
+RF Premium,Without WAR,"{""max_depth"": 3, ""min_samples_leaf"": 3}",3.828774811181794
+RF Premium,Without WAR,"{""max_depth"": 3, ""min_samples_leaf"": 5}",3.938672378659983
+RF Premium,Without WAR,"{""max_depth"": 3, ""min_samples_leaf"": 10}",4.517291659818669
+RF Premium,Without WAR,"{""max_depth"": 5, ""min_samples_leaf"": 3}",3.8361209385177335
+RF Premium,Without WAR,"{""max_depth"": 5, ""min_samples_leaf"": 5}",3.943172956651636
+RF Premium,Without WAR,"{""max_depth"": 5, ""min_samples_leaf"": 10}",4.517291659818669

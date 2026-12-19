@@ -1,0 +1,13 @@
+Model,Variant,Buffer,Buffer_M,CalibrationN
+Ridge Premium,Without WAR,None,0.0,64
+Ridge Premium,Without WAR,q50,0.0,64
+Ridge Premium,Without WAR,q75,1.4863235115908853,64
+Ridge Premium,Without WAR,q90,6.385572293570404,64
+Linear baseline,Without WAR,None,0.0,64
+Linear baseline,Without WAR,q50,0.0,64
+Linear baseline,Without WAR,q75,0.8137351221830675,64
+Linear baseline,Without WAR,q90,5.729069956863526,64
+RF Premium,With WAR,None,0.0,64
+RF Premium,With WAR,q50,0.0,64
+RF Premium,With WAR,q75,1.668872665899386,64
+RF Premium,With WAR,q90,5.048263104489512,64

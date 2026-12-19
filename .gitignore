@@ -1,2 +1,13 @@
 .venv
 .DS_store
+
+.DS_Store
+.venv/
+.venv_final/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.Rhistory
+.vscode/
+.env
+/documentation/

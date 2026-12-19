@@ -1,0 +1,4 @@
+DecisionYear,PredictionTarget,TrainTargetYears,TrainN,PredictN,CandidateN,SharedPlayerIDs,SharedPlayerTargetKeys,MaxAbsDifference,MatchesM3
+2023,2024,2023–2023,689,654,125,529,0,2.220446049250313e-16,True
+2024,2025,2023–2024,1343,649,114,533,0,8.881784197001252e-16,True
+2025,2026,2023–2025,1992,667,116,560,0,4.440892098500626e-16,True

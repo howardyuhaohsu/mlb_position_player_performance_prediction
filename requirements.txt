@@ -1,7 +1,10 @@
-scikit-learn
-pandas
-numpy
-matplotlib
-openpyxl
-path
-numpy
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
+openpyxl==3.1.5
+ipython==9.14.0
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==7.2.0
+notebook==7.5.3
