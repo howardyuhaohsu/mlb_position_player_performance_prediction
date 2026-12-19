@@ -1,4 +1,4 @@
 Model,CV_MAE_M,CV_SD_M,Best_Params
-RF Premium,2.778895469182937,0.2861762360443664,"{'model__max_depth': 3, 'model__min_samples_leaf': 3}"
-Ridge Premium,3.0572896446658016,0.5460101258710113,{'model__alpha': 10}
-Linear baseline,3.2515220152757918,0.592419172379575,{}
+RF Premium,2.7608734139310878,0.8627975243383245,"{'model__max_depth': 5, 'model__min_samples_leaf': 5}"
+Ridge Premium,2.8585805343261903,0.6302871543551644,{'model__alpha': 10}
+Linear baseline,3.0364649596305484,0.5670498939861449,{}

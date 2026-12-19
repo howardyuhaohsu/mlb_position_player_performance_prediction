@@ -1,0 +1,7 @@
+Model,Variant,TrainN,ValidationN,Validation_MAE_M,Params
+Linear baseline,With WAR,55,64,3.556645302175382,{}
+Ridge Premium,With WAR,55,64,3.361820555146689,"{""alpha"": 10}"
+RF Premium,With WAR,55,64,3.5414293007168594,"{""max_depth"": 3, ""min_samples_leaf"": 3}"
+Linear baseline,Without WAR,55,64,3.384726081909964,{}
+Ridge Premium,Without WAR,55,64,3.323122346384805,"{""alpha"": 10}"
+RF Premium,Without WAR,55,64,3.828774811181794,"{""max_depth"": 3, ""min_samples_leaf"": 3}"

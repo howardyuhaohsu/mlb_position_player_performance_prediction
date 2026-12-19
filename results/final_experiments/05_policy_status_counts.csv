@@ -1,0 +1,35 @@
+Model,Variant,Buffer,Pool,Abstain,Over budget,Unknown,Within budget
+Known cost benchmark,Extra information,None,Observed 50,0,0,0,4
+Linear baseline,Without WAR,None,Full 116,0,3,1,0
+Linear baseline,Without WAR,None,Observed 50,0,2,0,2
+Linear baseline,Without WAR,q50,Full 116,0,3,1,0
+Linear baseline,Without WAR,q50,Observed 50,0,2,0,2
+Linear baseline,Without WAR,q75,Full 116,1,1,2,0
+Linear baseline,Without WAR,q75,Observed 50,1,1,0,2
+Linear baseline,Without WAR,q90,Full 116,3,0,1,0
+Linear baseline,Without WAR,q90,Observed 50,3,0,0,1
+M3 Linear,With WAR,None,Full 116,0,3,1,0
+M3 Linear,With WAR,None,Observed 50,0,2,0,2
+M3 RF,With WAR,None,Full 116,1,2,1,0
+M3 RF,With WAR,None,Observed 50,1,2,0,1
+M3 Ridge,With WAR,None,Full 116,0,2,2,0
+M3 Ridge,With WAR,None,Observed 50,1,2,0,1
+Oracle hindsight,Extra information,None,Observed 50,0,0,0,4
+Persistence + Linear,Without WAR,None,Full 116,0,1,3,0
+Persistence + Linear,Without WAR,None,Observed 50,0,1,0,3
+RF Premium,With WAR,None,Full 116,1,2,1,0
+RF Premium,With WAR,None,Observed 50,1,2,0,1
+RF Premium,With WAR,q50,Full 116,1,2,1,0
+RF Premium,With WAR,q50,Observed 50,1,2,0,1
+RF Premium,With WAR,q75,Full 116,2,1,1,0
+RF Premium,With WAR,q75,Observed 50,2,1,0,1
+RF Premium,With WAR,q90,Full 116,3,0,0,1
+RF Premium,With WAR,q90,Observed 50,3,0,0,1
+Ridge Premium,Without WAR,None,Full 116,0,2,2,0
+Ridge Premium,Without WAR,None,Observed 50,1,2,0,1
+Ridge Premium,Without WAR,q50,Full 116,0,2,2,0
+Ridge Premium,Without WAR,q50,Observed 50,1,2,0,1
+Ridge Premium,Without WAR,q75,Full 116,1,1,2,0
+Ridge Premium,Without WAR,q75,Observed 50,2,1,0,1
+Ridge Premium,Without WAR,q90,Full 116,3,0,1,0
+Ridge Premium,Without WAR,q90,Observed 50,3,0,0,1
